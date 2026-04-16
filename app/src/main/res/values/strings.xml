@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">挪车提醒</string>
+    <string name="accessibility_service_label">挪车提醒服务</string>
+    <string name="accessibility_service_description">监听短信通知，当收到包含"挪车"、"移车"等关键词的短信时，强提醒用户及时处理。</string>
+    <string name="notification_listener_service_label">挪车提醒通知监听</string>
+    <string name="notification_listener_service_description">读取通知栏中的短信通知，当检测到挪车关键词时强提醒。</string>
+    
+    <!-- 权限相关 -->
+    <string name="permission_required">需要权限</string>
+    <string name="permission_notification">需要通知权限来监听短信通知</string>
+    <string name="permission_overlay">需要悬浮窗权限来显示全屏提醒</string>
+    <string name="grant_permission">授权</string>
+    
+    <!-- 主界面 -->
+    <string name="service_status">服务状态</string>
+    <string name="service_enabled">已启用</string>
+    <string name="service_disabled">未启用</string>
+    <string name="enable_service">开启挪车提醒</string>
+    <string name="disable_service">关闭挪车提醒</string>
+    <string name="alert_history">提醒记录</string>
+    <string name="settings">设置</string>
+    <string name="keywords_setting">关键词设置</string>
+    <string name="alert_mode_setting">提醒方式</string>
+    
+    <!-- 提醒设置 -->
+    <string name="alert_duration">提醒持续时间</string>
+    <string name="alert_vibration">震动提醒</string>
+    <string name="alert_sound">声音提醒</string>
+    <string name="alert_flash">屏幕闪烁</string>
+    
+    <!-- 提醒界面 -->
+    <string name="alert_title">挪车提醒</string>
+    <string name="alert_message">收到挪车短信，请立即处理！</string>
+    <string name="alert_dismiss">我知道了</string>
+    <string name="alert_call_back">回拨电话</string>
+    
+    <!-- 设置界面 -->
+    <string name="default_keywords">挪车,移车,请移车,请挪车,麻烦挪车</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="add_keyword">添加关键词</string>
+</resources>

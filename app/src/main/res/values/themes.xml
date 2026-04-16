@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.NC_APP" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- 全屏提醒主题 - 增强锁屏显示配置 -->
+    <style name="Theme.NC_APP.Alert" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <!-- 锁屏显示 -->
+        <item name="android:showWhenLocked">true</item>
+        <item name="android:turnScreenOn">true</item>
+        <!-- 保持屏幕常亮 -->
+        <item name="android:keepScreenOn">true</item>
+        <!-- 窗口显示方式 -->
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>
